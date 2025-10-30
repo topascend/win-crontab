@@ -1,0 +1,3412 @@
+[2025-10-30 13:58:28] 定时任务执行程序启动 (交互模式)
+[2025-10-30 13:58:28] 成功加载配置文件，共找到 5 个任务
+[2025-10-30 13:58:28] 成功注册任务: test-task-1 (*/5 * * * * *)
+[2025-10-30 13:58:28] 成功注册任务: daily-backup (0 0 3 * * *)
+[2025-10-30 13:58:28] 成功注册任务: weekly-report (0 0 0 * * 0)
+[2025-10-30 13:58:28] 成功注册任务: 3秒 PHP版本555 (*/3 * * * * *)
+[2025-10-30 13:58:28] 成功注册任务: new-task (0 0 12 * * *)
+[2025-10-30 13:58:28] 定时任务管理器已启动，共加载 5 个任务
+[2025-10-30 13:58:28] 配置文件监控器已启动
+[2025-10-30 13:58:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:30] 开始执行任务: test-task-1
+[2025-10-30 13:58:30] 任务执行成功: test-task-1, 耗时: 16.1412ms
+[2025-10-30 13:58:30] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:30] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4056ms
+[2025-10-30 13:58:30] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:33] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0246ms
+[2025-10-30 13:58:33] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:35] 开始执行任务: test-task-1
+[2025-10-30 13:58:35] 任务执行成功: test-task-1, 耗时: 13.9745ms
+[2025-10-30 13:58:35] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:36] 任务执行成功: 3秒 PHP版本555, 耗时: 84.583ms
+[2025-10-30 13:58:36] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:39] 任务执行成功: 3秒 PHP版本555, 耗时: 87.181ms
+[2025-10-30 13:58:39] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:40] 开始执行任务: test-task-1
+[2025-10-30 13:58:40] 任务执行成功: test-task-1, 耗时: 13.3565ms
+[2025-10-30 13:58:40] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:42] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7992ms
+[2025-10-30 13:58:42] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:45] 开始执行任务: test-task-1
+[2025-10-30 13:58:45] 任务执行成功: test-task-1, 耗时: 15.9571ms
+[2025-10-30 13:58:45] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:45] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8467ms
+[2025-10-30 13:58:45] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:48] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9761ms
+[2025-10-30 13:58:48] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:50] 开始执行任务: test-task-1
+[2025-10-30 13:58:50] 任务执行成功: test-task-1, 耗时: 13.9689ms
+[2025-10-30 13:58:50] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:51] 任务执行成功: 3秒 PHP版本555, 耗时: 84.918ms
+[2025-10-30 13:58:51] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:54] 任务执行成功: 3秒 PHP版本555, 耗时: 104.7925ms
+[2025-10-30 13:58:54] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:58:55] 开始执行任务: test-task-1
+[2025-10-30 13:58:55] 任务执行成功: test-task-1, 耗时: 14.0687ms
+[2025-10-30 13:58:55] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:58:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:58:57] 任务执行成功: 3秒 PHP版本555, 耗时: 104.2777ms
+[2025-10-30 13:58:57] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:00] 开始执行任务: test-task-1
+[2025-10-30 13:59:00] 任务执行成功: test-task-1, 耗时: 16.081ms
+[2025-10-30 13:59:00] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:00] 任务执行成功: 3秒 PHP版本555, 耗时: 88.1577ms
+[2025-10-30 13:59:00] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:03] 任务执行成功: 3秒 PHP版本555, 耗时: 103.4752ms
+[2025-10-30 13:59:03] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:05] 开始执行任务: test-task-1
+[2025-10-30 13:59:05] 任务执行成功: test-task-1, 耗时: 14.0124ms
+[2025-10-30 13:59:05] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:06] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3769ms
+[2025-10-30 13:59:06] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:09] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3105ms
+[2025-10-30 13:59:09] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:10] 开始执行任务: test-task-1
+[2025-10-30 13:59:10] 任务执行成功: test-task-1, 耗时: 13.9556ms
+[2025-10-30 13:59:10] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:12] 任务执行成功: 3秒 PHP版本555, 耗时: 86.4475ms
+[2025-10-30 13:59:12] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:15] 开始执行任务: test-task-1
+[2025-10-30 13:59:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:15] 任务执行成功: test-task-1, 耗时: 16.068ms
+[2025-10-30 13:59:15] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:15] 任务执行成功: 3秒 PHP版本555, 耗时: 87.1014ms
+[2025-10-30 13:59:15] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:18] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0394ms
+[2025-10-30 13:59:18] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:20] 开始执行任务: test-task-1
+[2025-10-30 13:59:20] 任务执行成功: test-task-1, 耗时: 13.2755ms
+[2025-10-30 13:59:20] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.4123ms
+[2025-10-30 13:59:21] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1245ms
+[2025-10-30 13:59:24] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:25] 开始执行任务: test-task-1
+[2025-10-30 13:59:25] 任务执行成功: test-task-1, 耗时: 13.8796ms
+[2025-10-30 13:59:25] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:27] 任务执行成功: 3秒 PHP版本555, 耗时: 84.6272ms
+[2025-10-30 13:59:27] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:30] 开始执行任务: test-task-1
+[2025-10-30 13:59:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:30] 任务执行成功: test-task-1, 耗时: 16.2915ms
+[2025-10-30 13:59:30] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:30] 任务执行成功: 3秒 PHP版本555, 耗时: 87.1722ms
+[2025-10-30 13:59:30] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:33] 任务执行成功: 3秒 PHP版本555, 耗时: 85.4903ms
+[2025-10-30 13:59:33] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:35] 开始执行任务: test-task-1
+[2025-10-30 13:59:35] 任务执行成功: test-task-1, 耗时: 13.8969ms
+[2025-10-30 13:59:35] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:36] 任务执行成功: 3秒 PHP版本555, 耗时: 85.8353ms
+[2025-10-30 13:59:36] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:39] 任务执行成功: 3秒 PHP版本555, 耗时: 170.5312ms
+[2025-10-30 13:59:39] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:40] 开始执行任务: test-task-1
+[2025-10-30 13:59:40] 任务执行成功: test-task-1, 耗时: 14.5524ms
+[2025-10-30 13:59:40] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:42] 任务执行成功: 3秒 PHP版本555, 耗时: 116.54ms
+[2025-10-30 13:59:42] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:45] 开始执行任务: test-task-1
+[2025-10-30 13:59:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:45] 任务执行成功: test-task-1, 耗时: 17.2206ms
+[2025-10-30 13:59:45] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:45] 任务执行成功: 3秒 PHP版本555, 耗时: 92.341ms
+[2025-10-30 13:59:45] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:48] 任务执行成功: 3秒 PHP版本555, 耗时: 88.7995ms
+[2025-10-30 13:59:48] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:50] 开始执行任务: test-task-1
+[2025-10-30 13:59:50] 任务执行成功: test-task-1, 耗时: 14.433ms
+[2025-10-30 13:59:50] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:51] 任务执行成功: 3秒 PHP版本555, 耗时: 92.5142ms
+[2025-10-30 13:59:51] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:54] 任务执行成功: 3秒 PHP版本555, 耗时: 89.3738ms
+[2025-10-30 13:59:54] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 13:59:55] 开始执行任务: test-task-1
+[2025-10-30 13:59:55] 任务执行成功: test-task-1, 耗时: 14.2607ms
+[2025-10-30 13:59:55] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 13:59:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 13:59:57] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3105ms
+[2025-10-30 13:59:57] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:00] 开始执行任务: test-task-1
+[2025-10-30 14:00:00] 任务执行成功: test-task-1, 耗时: 17.3726ms
+[2025-10-30 14:00:00] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:00] 任务执行成功: 3秒 PHP版本555, 耗时: 88.8197ms
+[2025-10-30 14:00:00] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:03] 任务执行成功: 3秒 PHP版本555, 耗时: 85.9056ms
+[2025-10-30 14:00:03] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:05] 开始执行任务: test-task-1
+[2025-10-30 14:00:05] 任务执行成功: test-task-1, 耗时: 13.9966ms
+[2025-10-30 14:00:05] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:06] 任务执行成功: 3秒 PHP版本555, 耗时: 85.05ms
+[2025-10-30 14:00:06] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:09] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9887ms
+[2025-10-30 14:00:09] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:10] 开始执行任务: test-task-1
+[2025-10-30 14:00:10] 任务执行成功: test-task-1, 耗时: 13.9631ms
+[2025-10-30 14:00:10] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:12] 任务执行成功: 3秒 PHP版本555, 耗时: 85.8491ms
+[2025-10-30 14:00:12] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:15] 开始执行任务: test-task-1
+[2025-10-30 14:00:15] 任务执行成功: test-task-1, 耗时: 16.5574ms
+[2025-10-30 14:00:15] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:15] 任务执行成功: 3秒 PHP版本555, 耗时: 87.3736ms
+[2025-10-30 14:00:15] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:18] 任务执行成功: 3秒 PHP版本555, 耗时: 86.5322ms
+[2025-10-30 14:00:18] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:20] 开始执行任务: test-task-1
+[2025-10-30 14:00:20] 任务执行成功: test-task-1, 耗时: 14.4713ms
+[2025-10-30 14:00:20] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1043ms
+[2025-10-30 14:00:21] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:24] 任务执行成功: 3秒 PHP版本555, 耗时: 86.0262ms
+[2025-10-30 14:00:24] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:25] 开始执行任务: test-task-1
+[2025-10-30 14:00:25] 任务执行成功: test-task-1, 耗时: 13.9329ms
+[2025-10-30 14:00:25] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:27] 任务执行成功: 3秒 PHP版本555, 耗时: 84.751ms
+[2025-10-30 14:00:27] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:30] 开始执行任务: test-task-1
+[2025-10-30 14:00:30] 任务执行成功: test-task-1, 耗时: 16.0459ms
+[2025-10-30 14:00:30] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:30] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8407ms
+[2025-10-30 14:00:30] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:33] 任务执行成功: 3秒 PHP版本555, 耗时: 84.4096ms
+[2025-10-30 14:00:33] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:35] 开始执行任务: test-task-1
+[2025-10-30 14:00:35] 任务执行成功: test-task-1, 耗时: 13.8106ms
+[2025-10-30 14:00:35] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:36] 任务执行成功: 3秒 PHP版本555, 耗时: 85.5193ms
+[2025-10-30 14:00:36] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.5602ms
+[2025-10-30 14:00:39] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:40] 开始执行任务: test-task-1
+[2025-10-30 14:00:40] 任务执行成功: test-task-1, 耗时: 14.0719ms
+[2025-10-30 14:00:40] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:42] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1049ms
+[2025-10-30 14:00:42] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:45] 开始执行任务: test-task-1
+[2025-10-30 14:00:45] 任务执行成功: test-task-1, 耗时: 16.0761ms
+[2025-10-30 14:00:45] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:45] 任务执行成功: 3秒 PHP版本555, 耗时: 88.1263ms
+[2025-10-30 14:00:45] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:48] 任务执行成功: 3秒 PHP版本555, 耗时: 84.2316ms
+[2025-10-30 14:00:48] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:50] 开始执行任务: test-task-1
+[2025-10-30 14:00:50] 任务执行成功: test-task-1, 耗时: 13.8827ms
+[2025-10-30 14:00:50] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:51] 任务执行成功: 3秒 PHP版本555, 耗时: 84.3479ms
+[2025-10-30 14:00:51] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:54] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3986ms
+[2025-10-30 14:00:54] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:00:55] 开始执行任务: test-task-1
+[2025-10-30 14:00:55] 任务执行成功: test-task-1, 耗时: 13.9584ms
+[2025-10-30 14:00:55] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:00:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:00:57] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7344ms
+[2025-10-30 14:00:57] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:00] 开始执行任务: test-task-1
+[2025-10-30 14:01:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:00] 任务执行成功: test-task-1, 耗时: 17.2046ms
+[2025-10-30 14:01:00] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:00] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4608ms
+[2025-10-30 14:01:00] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:03] 任务执行成功: 3秒 PHP版本555, 耗时: 85.177ms
+[2025-10-30 14:01:03] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:05] 开始执行任务: test-task-1
+[2025-10-30 14:01:05] 任务执行成功: test-task-1, 耗时: 13.4573ms
+[2025-10-30 14:01:05] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:06] 任务执行成功: 3秒 PHP版本555, 耗时: 88.2436ms
+[2025-10-30 14:01:06] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:09] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3859ms
+[2025-10-30 14:01:09] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:10] 开始执行任务: test-task-1
+[2025-10-30 14:01:10] 任务执行成功: test-task-1, 耗时: 13.5478ms
+[2025-10-30 14:01:10] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:12] 任务执行成功: 3秒 PHP版本555, 耗时: 84.3373ms
+[2025-10-30 14:01:12] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:15] 开始执行任务: test-task-1
+[2025-10-30 14:01:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:15] 任务执行成功: test-task-1, 耗时: 16.0024ms
+[2025-10-30 14:01:15] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:15] 任务执行成功: 3秒 PHP版本555, 耗时: 87.0746ms
+[2025-10-30 14:01:15] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:18] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3317ms
+[2025-10-30 14:01:18] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:20] 开始执行任务: test-task-1
+[2025-10-30 14:01:20] 任务执行成功: test-task-1, 耗时: 14.0182ms
+[2025-10-30 14:01:20] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0662ms
+[2025-10-30 14:01:21] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:24] 任务执行成功: 3秒 PHP版本555, 耗时: 84.647ms
+[2025-10-30 14:01:24] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:25] 开始执行任务: test-task-1
+[2025-10-30 14:01:25] 任务执行成功: test-task-1, 耗时: 14.1017ms
+[2025-10-30 14:01:25] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:27] 任务执行成功: 3秒 PHP版本555, 耗时: 84.4546ms
+[2025-10-30 14:01:27] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:30] 开始执行任务: test-task-1
+[2025-10-30 14:01:30] 任务执行成功: test-task-1, 耗时: 15.885ms
+[2025-10-30 14:01:30] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:30] 任务执行成功: 3秒 PHP版本555, 耗时: 86.7152ms
+[2025-10-30 14:01:30] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:33] 任务执行成功: 3秒 PHP版本555, 耗时: 84.4383ms
+[2025-10-30 14:01:33] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:35] 开始执行任务: test-task-1
+[2025-10-30 14:01:35] 任务执行成功: test-task-1, 耗时: 13.9671ms
+[2025-10-30 14:01:35] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:36] 任务执行成功: 3秒 PHP版本555, 耗时: 84.8019ms
+[2025-10-30 14:01:36] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.7911ms
+[2025-10-30 14:01:39] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:40] 开始执行任务: test-task-1
+[2025-10-30 14:01:40] 任务执行成功: test-task-1, 耗时: 13.6155ms
+[2025-10-30 14:01:40] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:42] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3597ms
+[2025-10-30 14:01:42] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:45] 开始执行任务: test-task-1
+[2025-10-30 14:01:45] 任务执行成功: test-task-1, 耗时: 15.468ms
+[2025-10-30 14:01:45] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:45] 任务执行成功: 3秒 PHP版本555, 耗时: 86.3489ms
+[2025-10-30 14:01:45] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:48] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6114ms
+[2025-10-30 14:01:48] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:50] 开始执行任务: test-task-1
+[2025-10-30 14:01:50] 任务执行成功: test-task-1, 耗时: 13.9933ms
+[2025-10-30 14:01:50] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:51] 任务执行成功: 3秒 PHP版本555, 耗时: 191.9575ms
+[2025-10-30 14:01:51] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:54] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8442ms
+[2025-10-30 14:01:54] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:01:55] 开始执行任务: test-task-1
+[2025-10-30 14:01:55] 任务执行成功: test-task-1, 耗时: 16.4593ms
+[2025-10-30 14:01:55] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:01:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:01:57] 任务执行成功: 3秒 PHP版本555, 耗时: 86.896ms
+[2025-10-30 14:01:57] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:00] 开始执行任务: test-task-1
+[2025-10-30 14:02:00] 任务执行成功: test-task-1, 耗时: 20.519ms
+[2025-10-30 14:02:00] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:00] 任务执行成功: 3秒 PHP版本555, 耗时: 92.8209ms
+[2025-10-30 14:02:00] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:03] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6503ms
+[2025-10-30 14:02:03] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:05] 开始执行任务: test-task-1
+[2025-10-30 14:02:05] 任务执行成功: test-task-1, 耗时: 14.1587ms
+[2025-10-30 14:02:05] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:06] 任务执行成功: 3秒 PHP版本555, 耗时: 87.0743ms
+[2025-10-30 14:02:06] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:09] 任务执行成功: 3秒 PHP版本555, 耗时: 86.857ms
+[2025-10-30 14:02:09] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:10] 开始执行任务: test-task-1
+[2025-10-30 14:02:10] 任务执行成功: test-task-1, 耗时: 14.4773ms
+[2025-10-30 14:02:10] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:12] 任务执行成功: 3秒 PHP版本555, 耗时: 88.0438ms
+[2025-10-30 14:02:12] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:15] 开始执行任务: test-task-1
+[2025-10-30 14:02:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:15] 任务执行成功: test-task-1, 耗时: 38.7761ms
+[2025-10-30 14:02:15] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:15] 任务执行成功: 3秒 PHP版本555, 耗时: 182.32ms
+[2025-10-30 14:02:15] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:18] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4222ms
+[2025-10-30 14:02:18] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:20] 开始执行任务: test-task-1
+[2025-10-30 14:02:20] 任务执行成功: test-task-1, 耗时: 13.9812ms
+[2025-10-30 14:02:20] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:21] 任务执行成功: 3秒 PHP版本555, 耗时: 97.4632ms
+[2025-10-30 14:02:21] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:24] 任务执行成功: 3秒 PHP版本555, 耗时: 97.2408ms
+[2025-10-30 14:02:24] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:25] 开始执行任务: test-task-1
+[2025-10-30 14:02:25] 任务执行成功: test-task-1, 耗时: 13.9472ms
+[2025-10-30 14:02:25] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:27] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4794ms
+[2025-10-30 14:02:27] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:30] 开始执行任务: test-task-1
+[2025-10-30 14:02:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:30] 任务执行成功: test-task-1, 耗时: 16.1276ms
+[2025-10-30 14:02:30] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:30] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8717ms
+[2025-10-30 14:02:30] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:33] 任务执行成功: 3秒 PHP版本555, 耗时: 87.5914ms
+[2025-10-30 14:02:33] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:35] 开始执行任务: test-task-1
+[2025-10-30 14:02:35] 任务执行成功: test-task-1, 耗时: 13.9138ms
+[2025-10-30 14:02:35] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:36] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4784ms
+[2025-10-30 14:02:36] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:39] 任务执行成功: 3秒 PHP版本555, 耗时: 115.7686ms
+[2025-10-30 14:02:39] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:40] 开始执行任务: test-task-1
+[2025-10-30 14:02:40] 任务执行成功: test-task-1, 耗时: 14.5529ms
+[2025-10-30 14:02:40] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:42] 任务执行成功: 3秒 PHP版本555, 耗时: 86.6377ms
+[2025-10-30 14:02:42] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:45] 开始执行任务: test-task-1
+[2025-10-30 14:02:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:45] 任务执行成功: test-task-1, 耗时: 16.5906ms
+[2025-10-30 14:02:45] 任务 'test-task-1' 输出: Hello World
+
+[2025-10-30 14:02:45] 任务执行成功: 3秒 PHP版本555, 耗时: 89.1394ms
+[2025-10-30 14:02:45] 任务 '3秒 PHP版本555' 输出: PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:02:46] 配置文件监控器已停止
+[2025-10-30 14:02:46] 正在停止定时任务管理器...
+[2025-10-30 14:02:46] 定时任务执行程序已退出
+[2025-10-30 14:02:56] 定时任务执行程序启动 (交互模式)
+[2025-10-30 14:02:56] 成功加载配置文件，共找到 5 个任务
+[2025-10-30 14:02:56] 成功注册任务: test-task-1 (*/5 * * * * *)
+[2025-10-30 14:02:56] 成功注册任务: daily-backup (0 0 3 * * *)
+[2025-10-30 14:02:56] 成功注册任务: weekly-report (0 0 0 * * 0)
+[2025-10-30 14:02:56] 成功注册任务: 3秒 PHP版本555 (*/3 * * * * *)
+[2025-10-30 14:02:56] 成功注册任务: new-task (0 0 12 * * *)
+[2025-10-30 14:02:56] 定时任务管理器已启动，共加载 5 个任务
+[2025-10-30 14:02:56] 配置文件监控器已启动
+[2025-10-30 14:02:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:02:57] 任务执行成功: 3秒 PHP版本555, 耗时: 78.2285ms
+[2025-10-30 14:02:57] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:00] 开始执行任务: test-task-1
+[2025-10-30 14:03:00] 任务执行成功: test-task-1, 耗时: 12.498ms
+[2025-10-30 14:03:00] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:00] 任务执行成功: 3秒 PHP版本555, 耗时: 76.9508ms
+[2025-10-30 14:03:00] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:03] 任务执行成功: 3秒 PHP版本555, 耗时: 74.9167ms
+[2025-10-30 14:03:03] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:05] 开始执行任务: test-task-1
+[2025-10-30 14:03:05] 任务执行成功: test-task-1, 耗时: 10.3792ms
+[2025-10-30 14:03:05] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:06] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8863ms
+[2025-10-30 14:03:06] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:09] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3536ms
+[2025-10-30 14:03:09] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:10] 开始执行任务: test-task-1
+[2025-10-30 14:03:10] 任务执行成功: test-task-1, 耗时: 10.4897ms
+[2025-10-30 14:03:10] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:12] 任务执行成功: 3秒 PHP版本555, 耗时: 77.2802ms
+[2025-10-30 14:03:12] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:15] 开始执行任务: test-task-1
+[2025-10-30 14:03:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:15] 任务执行成功: test-task-1, 耗时: 11.001ms
+[2025-10-30 14:03:15] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:15] 任务执行成功: 3秒 PHP版本555, 耗时: 75.6598ms
+[2025-10-30 14:03:15] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:18] 任务执行成功: 3秒 PHP版本555, 耗时: 75.5343ms
+[2025-10-30 14:03:18] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:20] 开始执行任务: test-task-1
+[2025-10-30 14:03:20] 任务执行成功: test-task-1, 耗时: 10.3887ms
+[2025-10-30 14:03:20] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:21] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8051ms
+[2025-10-30 14:03:21] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:24] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3124ms
+[2025-10-30 14:03:24] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:25] 开始执行任务: test-task-1
+[2025-10-30 14:03:25] 任务执行成功: test-task-1, 耗时: 10.4729ms
+[2025-10-30 14:03:25] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:27] 任务执行成功: 3秒 PHP版本555, 耗时: 75.2339ms
+[2025-10-30 14:03:27] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:30] 开始执行任务: test-task-1
+[2025-10-30 14:03:30] 任务执行成功: test-task-1, 耗时: 10.2789ms
+[2025-10-30 14:03:30] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:30] 任务执行成功: 3秒 PHP版本555, 耗时: 76.1868ms
+[2025-10-30 14:03:30] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:33] 任务执行成功: 3秒 PHP版本555, 耗时: 75.7776ms
+[2025-10-30 14:03:33] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:35] 开始执行任务: test-task-1
+[2025-10-30 14:03:35] 任务执行成功: test-task-1, 耗时: 10.5316ms
+[2025-10-30 14:03:35] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:36] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8215ms
+[2025-10-30 14:03:36] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3232ms
+[2025-10-30 14:03:39] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:40] 开始执行任务: test-task-1
+[2025-10-30 14:03:40] 任务执行成功: test-task-1, 耗时: 10.2552ms
+[2025-10-30 14:03:40] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:42] 任务执行成功: 3秒 PHP版本555, 耗时: 75.2409ms
+[2025-10-30 14:03:42] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:45] 开始执行任务: test-task-1
+[2025-10-30 14:03:45] 任务执行成功: test-task-1, 耗时: 10.942ms
+[2025-10-30 14:03:45] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:45] 任务执行成功: 3秒 PHP版本555, 耗时: 77.1484ms
+[2025-10-30 14:03:45] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:48] 任务执行成功: 3秒 PHP版本555, 耗时: 74.8927ms
+[2025-10-30 14:03:48] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:50] 开始执行任务: test-task-1
+[2025-10-30 14:03:50] 任务执行成功: test-task-1, 耗时: 10.3435ms
+[2025-10-30 14:03:50] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:51] 任务执行成功: 3秒 PHP版本555, 耗时: 74.8442ms
+[2025-10-30 14:03:51] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:54] 任务执行成功: 3秒 PHP版本555, 耗时: 75.4778ms
+[2025-10-30 14:03:54] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:03:55] 开始执行任务: test-task-1
+[2025-10-30 14:03:55] 任务执行成功: test-task-1, 耗时: 10.3994ms
+[2025-10-30 14:03:55] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:03:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:03:57] 任务执行成功: 3秒 PHP版本555, 耗时: 76.8211ms
+[2025-10-30 14:03:57] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:00] 开始执行任务: test-task-1
+[2025-10-30 14:04:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:00] 任务执行成功: test-task-1, 耗时: 11.6375ms
+[2025-10-30 14:04:00] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:00] 任务执行成功: 3秒 PHP版本555, 耗时: 77.4528ms
+[2025-10-30 14:04:00] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:03] 任务执行成功: 3秒 PHP版本555, 耗时: 78.907ms
+[2025-10-30 14:04:03] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:05] 开始执行任务: test-task-1
+[2025-10-30 14:04:05] 任务执行成功: test-task-1, 耗时: 10.9176ms
+[2025-10-30 14:04:05] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:06] 任务执行成功: 3秒 PHP版本555, 耗时: 75.1343ms
+[2025-10-30 14:04:06] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:09] 任务执行成功: 3秒 PHP版本555, 耗时: 77.1145ms
+[2025-10-30 14:04:09] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:10] 开始执行任务: test-task-1
+[2025-10-30 14:04:10] 任务执行成功: test-task-1, 耗时: 10.9909ms
+[2025-10-30 14:04:10] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:12] 任务执行成功: 3秒 PHP版本555, 耗时: 76.4412ms
+[2025-10-30 14:04:12] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:15] 开始执行任务: test-task-1
+[2025-10-30 14:04:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:15] 任务执行成功: test-task-1, 耗时: 10.7549ms
+[2025-10-30 14:04:15] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:15] 任务执行成功: 3秒 PHP版本555, 耗时: 75.32ms
+[2025-10-30 14:04:15] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:18] 任务执行成功: 3秒 PHP版本555, 耗时: 75.0187ms
+[2025-10-30 14:04:18] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:20] 开始执行任务: test-task-1
+[2025-10-30 14:04:20] 任务执行成功: test-task-1, 耗时: 11.463ms
+[2025-10-30 14:04:20] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:21] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3053ms
+[2025-10-30 14:04:21] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:24] 任务执行成功: 3秒 PHP版本555, 耗时: 75.7439ms
+[2025-10-30 14:04:24] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:25] 开始执行任务: test-task-1
+[2025-10-30 14:04:25] 任务执行成功: test-task-1, 耗时: 11.0062ms
+[2025-10-30 14:04:25] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:27] 任务执行成功: 3秒 PHP版本555, 耗时: 75.6774ms
+[2025-10-30 14:04:27] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:30] 开始执行任务: test-task-1
+[2025-10-30 14:04:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:30] 任务执行成功: test-task-1, 耗时: 10.9163ms
+[2025-10-30 14:04:30] 任务 test-task-1 输出: 
+Hello World
+
+[2025-10-30 14:04:30] 任务执行成功: 3秒 PHP版本555, 耗时: 75.9377ms
+[2025-10-30 14:04:30] 任务 3秒 PHP版本555 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:30] 配置文件监控器已停止
+[2025-10-30 14:04:30] 正在停止定时任务管理器...
+[2025-10-30 14:04:30] 定时任务执行程序已退出
+[2025-10-30 14:04:38] 定时任务执行程序启动 (交互模式)
+[2025-10-30 14:04:38] 成功加载配置文件，共找到 5 个任务
+[2025-10-30 14:04:38] 成功注册任务: test-task-1 (*/5 * * * * *)
+[2025-10-30 14:04:38] 成功注册任务: daily-backup (0 0 3 * * *)
+[2025-10-30 14:04:38] 成功注册任务: weekly-report (0 0 0 * * 0)
+[2025-10-30 14:04:38] 成功注册任务: 3秒 PHP版本555 (*/3 * * * * *)
+[2025-10-30 14:04:38] 成功注册任务: new-task (0 0 12 * * *)
+[2025-10-30 14:04:38] 定时任务管理器已启动，共加载 5 个任务
+[2025-10-30 14:04:38] 配置文件监控器已启动
+[2025-10-30 14:04:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:39] 任务执行成功: 3秒 PHP版本555, 耗时: 90.7608ms
+[2025-10-30 14:04:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:40] 开始执行任务: test-task-1
+[2025-10-30 14:04:40] 任务执行成功: test-task-1, 耗时: 10.4592ms
+[2025-10-30 14:04:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:04:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:42] 任务执行成功: 3秒 PHP版本555, 耗时: 94.408ms
+[2025-10-30 14:04:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:45] 开始执行任务: test-task-1
+[2025-10-30 14:04:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:45] 任务执行成功: test-task-1, 耗时: 11.492ms
+[2025-10-30 14:04:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:04:45] 任务执行成功: 3秒 PHP版本555, 耗时: 76.1213ms
+[2025-10-30 14:04:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:48] 任务执行成功: 3秒 PHP版本555, 耗时: 76.0116ms
+[2025-10-30 14:04:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:50] 开始执行任务: test-task-1
+[2025-10-30 14:04:50] 任务执行成功: test-task-1, 耗时: 10.8847ms
+[2025-10-30 14:04:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:04:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:51] 任务执行成功: 3秒 PHP版本555, 耗时: 76.2557ms
+[2025-10-30 14:04:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:54] 任务执行成功: 3秒 PHP版本555, 耗时: 151.0838ms
+[2025-10-30 14:04:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:04:55] 开始执行任务: test-task-1
+[2025-10-30 14:04:55] 任务执行成功: test-task-1, 耗时: 11.2283ms
+[2025-10-30 14:04:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:04:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:04:57] 任务执行成功: 3秒 PHP版本555, 耗时: 78.0652ms
+[2025-10-30 14:04:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:00] 开始执行任务: test-task-1
+[2025-10-30 14:05:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:00] 任务执行成功: test-task-1, 耗时: 10.6478ms
+[2025-10-30 14:05:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:00] 任务执行成功: 3秒 PHP版本555, 耗时: 79.7651ms
+[2025-10-30 14:05:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:03] 任务执行成功: 3秒 PHP版本555, 耗时: 79.4299ms
+[2025-10-30 14:05:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:05] 开始执行任务: test-task-1
+[2025-10-30 14:05:05] 任务执行成功: test-task-1, 耗时: 10.3481ms
+[2025-10-30 14:05:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:06] 任务执行成功: 3秒 PHP版本555, 耗时: 78.2827ms
+[2025-10-30 14:05:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:09] 任务执行成功: 3秒 PHP版本555, 耗时: 78.2157ms
+[2025-10-30 14:05:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:10] 开始执行任务: test-task-1
+[2025-10-30 14:05:10] 任务执行成功: test-task-1, 耗时: 10.4004ms
+[2025-10-30 14:05:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:12] 任务执行成功: 3秒 PHP版本555, 耗时: 75.7873ms
+[2025-10-30 14:05:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:15] 开始执行任务: test-task-1
+[2025-10-30 14:05:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:15] 任务执行成功: test-task-1, 耗时: 10.9249ms
+[2025-10-30 14:05:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:15] 任务执行成功: 3秒 PHP版本555, 耗时: 77.1235ms
+[2025-10-30 14:05:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:18] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3248ms
+[2025-10-30 14:05:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:20] 开始执行任务: test-task-1
+[2025-10-30 14:05:20] 任务执行成功: test-task-1, 耗时: 10.3646ms
+[2025-10-30 14:05:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:21] 任务执行成功: 3秒 PHP版本555, 耗时: 75.5684ms
+[2025-10-30 14:05:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:24] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3151ms
+[2025-10-30 14:05:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:25] 开始执行任务: test-task-1
+[2025-10-30 14:05:25] 任务执行成功: test-task-1, 耗时: 10.3672ms
+[2025-10-30 14:05:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:27] 任务执行成功: 3秒 PHP版本555, 耗时: 75.0971ms
+[2025-10-30 14:05:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:30] 开始执行任务: test-task-1
+[2025-10-30 14:05:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:30] 任务执行成功: test-task-1, 耗时: 10.9283ms
+[2025-10-30 14:05:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:30] 任务执行成功: 3秒 PHP版本555, 耗时: 76.4334ms
+[2025-10-30 14:05:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:33] 任务执行成功: 3秒 PHP版本555, 耗时: 75.2648ms
+[2025-10-30 14:05:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:35] 开始执行任务: test-task-1
+[2025-10-30 14:05:35] 任务执行成功: test-task-1, 耗时: 10.683ms
+[2025-10-30 14:05:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:36] 任务执行成功: 3秒 PHP版本555, 耗时: 75.1264ms
+[2025-10-30 14:05:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:39] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8459ms
+[2025-10-30 14:05:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:40] 开始执行任务: test-task-1
+[2025-10-30 14:05:40] 任务执行成功: test-task-1, 耗时: 10.9099ms
+[2025-10-30 14:05:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:42] 任务执行成功: 3秒 PHP版本555, 耗时: 75.4005ms
+[2025-10-30 14:05:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:45] 开始执行任务: test-task-1
+[2025-10-30 14:05:45] 任务执行成功: test-task-1, 耗时: 11.3772ms
+[2025-10-30 14:05:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:45] 任务执行成功: 3秒 PHP版本555, 耗时: 77.8061ms
+[2025-10-30 14:05:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:48] 任务执行成功: 3秒 PHP版本555, 耗时: 75.5411ms
+[2025-10-30 14:05:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:50] 开始执行任务: test-task-1
+[2025-10-30 14:05:50] 任务执行成功: test-task-1, 耗时: 10.3325ms
+[2025-10-30 14:05:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:51] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8568ms
+[2025-10-30 14:05:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:54] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3261ms
+[2025-10-30 14:05:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:05:55] 开始执行任务: test-task-1
+[2025-10-30 14:05:55] 任务执行成功: test-task-1, 耗时: 10.9562ms
+[2025-10-30 14:05:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:05:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:05:57] 任务执行成功: 3秒 PHP版本555, 耗时: 78.8824ms
+[2025-10-30 14:05:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:00] 开始执行任务: test-task-1
+[2025-10-30 14:06:00] 任务执行成功: test-task-1, 耗时: 10.8329ms
+[2025-10-30 14:06:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:00] 任务执行成功: 3秒 PHP版本555, 耗时: 77.1281ms
+[2025-10-30 14:06:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:03] 任务执行成功: 3秒 PHP版本555, 耗时: 77.2897ms
+[2025-10-30 14:06:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:05] 开始执行任务: test-task-1
+[2025-10-30 14:06:05] 任务执行成功: test-task-1, 耗时: 10.3646ms
+[2025-10-30 14:06:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:06] 任务执行成功: 3秒 PHP版本555, 耗时: 81.1622ms
+[2025-10-30 14:06:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:09] 任务执行成功: 3秒 PHP版本555, 耗时: 78.3621ms
+[2025-10-30 14:06:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:10] 开始执行任务: test-task-1
+[2025-10-30 14:06:10] 任务执行成功: test-task-1, 耗时: 10.4297ms
+[2025-10-30 14:06:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:12] 任务执行成功: 3秒 PHP版本555, 耗时: 78.6618ms
+[2025-10-30 14:06:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:15] 开始执行任务: test-task-1
+[2025-10-30 14:06:15] 任务执行成功: test-task-1, 耗时: 11.4885ms
+[2025-10-30 14:06:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:15] 任务执行成功: 3秒 PHP版本555, 耗时: 80.5538ms
+[2025-10-30 14:06:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:18] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8799ms
+[2025-10-30 14:06:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:20] 开始执行任务: test-task-1
+[2025-10-30 14:06:20] 任务执行成功: test-task-1, 耗时: 10.4105ms
+[2025-10-30 14:06:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:21] 任务执行成功: 3秒 PHP版本555, 耗时: 77.983ms
+[2025-10-30 14:06:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:24] 任务执行成功: 3秒 PHP版本555, 耗时: 75.6716ms
+[2025-10-30 14:06:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:25] 开始执行任务: test-task-1
+[2025-10-30 14:06:25] 任务执行成功: test-task-1, 耗时: 10.3448ms
+[2025-10-30 14:06:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:27] 任务执行成功: 3秒 PHP版本555, 耗时: 76.8379ms
+[2025-10-30 14:06:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:30] 开始执行任务: test-task-1
+[2025-10-30 14:06:30] 任务执行成功: test-task-1, 耗时: 10.9196ms
+[2025-10-30 14:06:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:30] 任务执行成功: 3秒 PHP版本555, 耗时: 76.5049ms
+[2025-10-30 14:06:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:33] 任务执行成功: 3秒 PHP版本555, 耗时: 75.2694ms
+[2025-10-30 14:06:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:35] 开始执行任务: test-task-1
+[2025-10-30 14:06:35] 任务执行成功: test-task-1, 耗时: 11.2526ms
+[2025-10-30 14:06:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:36] 任务执行成功: 3秒 PHP版本555, 耗时: 77.2242ms
+[2025-10-30 14:06:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:39] 任务执行成功: 3秒 PHP版本555, 耗时: 78.7363ms
+[2025-10-30 14:06:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:40] 开始执行任务: test-task-1
+[2025-10-30 14:06:40] 任务执行成功: test-task-1, 耗时: 10.2616ms
+[2025-10-30 14:06:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:42] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3014ms
+[2025-10-30 14:06:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:45] 开始执行任务: test-task-1
+[2025-10-30 14:06:45] 任务执行成功: test-task-1, 耗时: 12.021ms
+[2025-10-30 14:06:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:45] 任务执行成功: 3秒 PHP版本555, 耗时: 107.8831ms
+[2025-10-30 14:06:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:48] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3772ms
+[2025-10-30 14:06:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:50] 开始执行任务: test-task-1
+[2025-10-30 14:06:50] 任务执行成功: test-task-1, 耗时: 10.4677ms
+[2025-10-30 14:06:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:51] 任务执行成功: 3秒 PHP版本555, 耗时: 75.509ms
+[2025-10-30 14:06:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:54] 任务执行成功: 3秒 PHP版本555, 耗时: 77.9342ms
+[2025-10-30 14:06:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:06:55] 开始执行任务: test-task-1
+[2025-10-30 14:06:55] 任务执行成功: test-task-1, 耗时: 10.7479ms
+[2025-10-30 14:06:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:06:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:06:57] 任务执行成功: 3秒 PHP版本555, 耗时: 77.3851ms
+[2025-10-30 14:06:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:00] 开始执行任务: test-task-1
+[2025-10-30 14:07:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:00] 任务执行成功: test-task-1, 耗时: 98.2626ms
+[2025-10-30 14:07:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:00] 任务执行成功: 3秒 PHP版本555, 耗时: 167.2718ms
+[2025-10-30 14:07:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:03] 任务执行成功: 3秒 PHP版本555, 耗时: 106.419ms
+[2025-10-30 14:07:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:05] 开始执行任务: test-task-1
+[2025-10-30 14:07:05] 任务执行成功: test-task-1, 耗时: 14.5851ms
+[2025-10-30 14:07:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:06] 任务执行成功: 3秒 PHP版本555, 耗时: 81.9432ms
+[2025-10-30 14:07:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:09] 任务执行成功: 3秒 PHP版本555, 耗时: 77.8695ms
+[2025-10-30 14:07:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:10] 开始执行任务: test-task-1
+[2025-10-30 14:07:10] 任务执行成功: test-task-1, 耗时: 10.8304ms
+[2025-10-30 14:07:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:12] 任务执行成功: 3秒 PHP版本555, 耗时: 76.5045ms
+[2025-10-30 14:07:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:15] 开始执行任务: test-task-1
+[2025-10-30 14:07:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:15] 任务执行成功: test-task-1, 耗时: 11.4905ms
+[2025-10-30 14:07:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:15] 任务执行成功: 3秒 PHP版本555, 耗时: 80.9906ms
+[2025-10-30 14:07:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:18] 任务执行成功: 3秒 PHP版本555, 耗时: 76.5547ms
+[2025-10-30 14:07:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:20] 开始执行任务: test-task-1
+[2025-10-30 14:07:20] 任务执行成功: test-task-1, 耗时: 10.7997ms
+[2025-10-30 14:07:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:21] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3708ms
+[2025-10-30 14:07:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:24] 任务执行成功: 3秒 PHP版本555, 耗时: 76.0258ms
+[2025-10-30 14:07:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:25] 开始执行任务: test-task-1
+[2025-10-30 14:07:25] 任务执行成功: test-task-1, 耗时: 10.8867ms
+[2025-10-30 14:07:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:27] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3204ms
+[2025-10-30 14:07:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:30] 开始执行任务: test-task-1
+[2025-10-30 14:07:30] 任务执行成功: test-task-1, 耗时: 12.9278ms
+[2025-10-30 14:07:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:30] 任务执行成功: 3秒 PHP版本555, 耗时: 80.0459ms
+[2025-10-30 14:07:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:33] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8165ms
+[2025-10-30 14:07:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:35] 开始执行任务: test-task-1
+[2025-10-30 14:07:35] 任务执行成功: test-task-1, 耗时: 10.9616ms
+[2025-10-30 14:07:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:36] 任务执行成功: 3秒 PHP版本555, 耗时: 75.7639ms
+[2025-10-30 14:07:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:39] 任务执行成功: 3秒 PHP版本555, 耗时: 82.1188ms
+[2025-10-30 14:07:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:40] 开始执行任务: test-task-1
+[2025-10-30 14:07:40] 任务执行成功: test-task-1, 耗时: 10.3948ms
+[2025-10-30 14:07:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:42] 任务执行成功: 3秒 PHP版本555, 耗时: 93.1529ms
+[2025-10-30 14:07:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:45] 开始执行任务: test-task-1
+[2025-10-30 14:07:45] 任务执行成功: test-task-1, 耗时: 10.9268ms
+[2025-10-30 14:07:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:45] 任务执行成功: 3秒 PHP版本555, 耗时: 76.4203ms
+[2025-10-30 14:07:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:48] 任务执行成功: 3秒 PHP版本555, 耗时: 78.1438ms
+[2025-10-30 14:07:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:50] 开始执行任务: test-task-1
+[2025-10-30 14:07:50] 任务执行成功: test-task-1, 耗时: 10.3834ms
+[2025-10-30 14:07:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:51] 任务执行成功: 3秒 PHP版本555, 耗时: 76.0464ms
+[2025-10-30 14:07:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:54] 任务执行成功: 3秒 PHP版本555, 耗时: 78.4314ms
+[2025-10-30 14:07:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:07:55] 开始执行任务: test-task-1
+[2025-10-30 14:07:55] 任务执行成功: test-task-1, 耗时: 11.1852ms
+[2025-10-30 14:07:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:07:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:07:57] 任务执行成功: 3秒 PHP版本555, 耗时: 76.6261ms
+[2025-10-30 14:07:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:00] 开始执行任务: test-task-1
+[2025-10-30 14:08:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:00] 任务执行成功: test-task-1, 耗时: 12.079ms
+[2025-10-30 14:08:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:00] 任务执行成功: 3秒 PHP版本555, 耗时: 77.4563ms
+[2025-10-30 14:08:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:03] 任务执行成功: 3秒 PHP版本555, 耗时: 76.1686ms
+[2025-10-30 14:08:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:05] 开始执行任务: test-task-1
+[2025-10-30 14:08:05] 任务执行成功: test-task-1, 耗时: 10.2661ms
+[2025-10-30 14:08:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:06] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3282ms
+[2025-10-30 14:08:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:09] 任务执行成功: 3秒 PHP版本555, 耗时: 74.9589ms
+[2025-10-30 14:08:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:10] 开始执行任务: test-task-1
+[2025-10-30 14:08:10] 任务执行成功: test-task-1, 耗时: 10.2268ms
+[2025-10-30 14:08:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:12] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8561ms
+[2025-10-30 14:08:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:15] 开始执行任务: test-task-1
+[2025-10-30 14:08:15] 任务执行成功: test-task-1, 耗时: 10.9425ms
+[2025-10-30 14:08:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:15] 任务执行成功: 3秒 PHP版本555, 耗时: 76.7124ms
+[2025-10-30 14:08:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:18] 任务执行成功: 3秒 PHP版本555, 耗时: 76.271ms
+[2025-10-30 14:08:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:20] 开始执行任务: test-task-1
+[2025-10-30 14:08:20] 任务执行成功: test-task-1, 耗时: 10.2393ms
+[2025-10-30 14:08:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:21] 任务执行成功: 3秒 PHP版本555, 耗时: 75.326ms
+[2025-10-30 14:08:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:24] 任务执行成功: 3秒 PHP版本555, 耗时: 75.4629ms
+[2025-10-30 14:08:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:25] 开始执行任务: test-task-1
+[2025-10-30 14:08:25] 任务执行成功: test-task-1, 耗时: 10.3507ms
+[2025-10-30 14:08:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:27] 任务执行成功: 3秒 PHP版本555, 耗时: 75.6899ms
+[2025-10-30 14:08:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:30] 开始执行任务: test-task-1
+[2025-10-30 14:08:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:30] 任务执行成功: test-task-1, 耗时: 10.9676ms
+[2025-10-30 14:08:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:30] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3155ms
+[2025-10-30 14:08:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:33] 任务执行成功: 3秒 PHP版本555, 耗时: 75.1529ms
+[2025-10-30 14:08:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:35] 开始执行任务: test-task-1
+[2025-10-30 14:08:35] 任务执行成功: test-task-1, 耗时: 10.2819ms
+[2025-10-30 14:08:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:36] 任务执行成功: 3秒 PHP版本555, 耗时: 75.4277ms
+[2025-10-30 14:08:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:39] 任务执行成功: 3秒 PHP版本555, 耗时: 83.4378ms
+[2025-10-30 14:08:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:40] 开始执行任务: test-task-1
+[2025-10-30 14:08:40] 任务执行成功: test-task-1, 耗时: 10.9895ms
+[2025-10-30 14:08:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:42] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8463ms
+[2025-10-30 14:08:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:45] 开始执行任务: test-task-1
+[2025-10-30 14:08:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:45] 任务执行成功: test-task-1, 耗时: 10.383ms
+[2025-10-30 14:08:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:45] 任务执行成功: 3秒 PHP版本555, 耗时: 96.761ms
+[2025-10-30 14:08:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:48] 任务执行成功: 3秒 PHP版本555, 耗时: 75.1467ms
+[2025-10-30 14:08:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:50] 开始执行任务: test-task-1
+[2025-10-30 14:08:50] 任务执行成功: test-task-1, 耗时: 10.6762ms
+[2025-10-30 14:08:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:51] 任务执行成功: 3秒 PHP版本555, 耗时: 75.3889ms
+[2025-10-30 14:08:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:54] 任务执行成功: 3秒 PHP版本555, 耗时: 75.4515ms
+[2025-10-30 14:08:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:08:55] 开始执行任务: test-task-1
+[2025-10-30 14:08:55] 任务执行成功: test-task-1, 耗时: 10.3466ms
+[2025-10-30 14:08:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:08:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:08:57] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8458ms
+[2025-10-30 14:08:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:00] 开始执行任务: test-task-1
+[2025-10-30 14:09:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:00] 任务执行成功: test-task-1, 耗时: 12.0562ms
+[2025-10-30 14:09:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:00] 任务执行成功: 3秒 PHP版本555, 耗时: 76.8061ms
+[2025-10-30 14:09:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:03] 任务执行成功: 3秒 PHP版本555, 耗时: 75.8831ms
+[2025-10-30 14:09:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:05] 开始执行任务: test-task-1
+[2025-10-30 14:09:05] 任务执行成功: test-task-1, 耗时: 10.9311ms
+[2025-10-30 14:09:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:06] 任务执行成功: 3秒 PHP版本555, 耗时: 75.0601ms
+[2025-10-30 14:09:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:09] 任务执行成功: 3秒 PHP版本555, 耗时: 74.8944ms
+[2025-10-30 14:09:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:10] 开始执行任务: test-task-1
+[2025-10-30 14:09:10] 任务执行成功: test-task-1, 耗时: 10.3565ms
+[2025-10-30 14:09:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:12] 任务执行成功: 3秒 PHP版本555, 耗时: 77.0781ms
+[2025-10-30 14:09:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:15] 开始执行任务: test-task-1
+[2025-10-30 14:09:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:15] 任务执行成功: test-task-1, 耗时: 11.5333ms
+[2025-10-30 14:09:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:15] 任务执行成功: 3秒 PHP版本555, 耗时: 76.5057ms
+[2025-10-30 14:09:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:18] 任务执行成功: 3秒 PHP版本555, 耗时: 77.9635ms
+[2025-10-30 14:09:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:20] 开始执行任务: test-task-1
+[2025-10-30 14:09:20] 任务执行成功: test-task-1, 耗时: 10.9389ms
+[2025-10-30 14:09:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:21] 任务执行成功: 3秒 PHP版本555, 耗时: 78.1667ms
+[2025-10-30 14:09:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:24] 任务执行成功: 3秒 PHP版本555, 耗时: 76.7241ms
+[2025-10-30 14:09:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:25] 开始执行任务: test-task-1
+[2025-10-30 14:09:25] 任务执行成功: test-task-1, 耗时: 11.0146ms
+[2025-10-30 14:09:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:27] 任务执行成功: 3秒 PHP版本555, 耗时: 76.8022ms
+[2025-10-30 14:09:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:30] 开始执行任务: test-task-1
+[2025-10-30 14:09:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:30] 任务执行成功: test-task-1, 耗时: 12.1364ms
+[2025-10-30 14:09:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:30] 任务执行成功: 3秒 PHP版本555, 耗时: 81.7471ms
+[2025-10-30 14:09:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:33] 任务执行成功: 3秒 PHP版本555, 耗时: 76.3509ms
+[2025-10-30 14:09:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:35] 开始执行任务: test-task-1
+[2025-10-30 14:09:35] 任务执行成功: test-task-1, 耗时: 10.8115ms
+[2025-10-30 14:09:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:36] 任务执行成功: 3秒 PHP版本555, 耗时: 75.7892ms
+[2025-10-30 14:09:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:39] 任务执行成功: 3秒 PHP版本555, 耗时: 77.9908ms
+[2025-10-30 14:09:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:40] 开始执行任务: test-task-1
+[2025-10-30 14:09:40] 任务执行成功: test-task-1, 耗时: 10.2853ms
+[2025-10-30 14:09:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:09:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:09:42] 任务执行成功: 3秒 PHP版本555, 耗时: 77.1865ms
+[2025-10-30 14:09:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:09:44] 配置文件监控器已停止
+[2025-10-30 14:09:44] 正在停止定时任务管理器...
+[2025-10-30 14:09:44] 定时任务执行程序已退出
+[2025-10-30 14:11:03] 定时任务执行程序启动 (交互模式)
+[2025-10-30 14:11:03] 成功加载配置文件，共找到 5 个任务
+[2025-10-30 14:11:03] 成功注册任务: test-task-1 (*/5 * * * * *)
+[2025-10-30 14:11:03] 成功注册任务: daily-backup (0 0 3 * * *)
+[2025-10-30 14:11:03] 成功注册任务: weekly-report (0 0 0 * * 0)
+[2025-10-30 14:11:03] 成功注册任务: 3秒 PHP版本555 (*/3 * * * * *)
+[2025-10-30 14:11:03] 成功注册任务: new-task (0 0 12 * * *)
+[2025-10-30 14:11:03] 定时任务管理器已启动，共加载 5 个任务
+[2025-10-30 14:11:03] 配置文件监控器已启动
+[2025-10-30 14:11:05] 开始执行任务: test-task-1
+[2025-10-30 14:11:05] 任务执行成功: test-task-1, 耗时: 15.1356ms
+[2025-10-30 14:11:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:06] 任务执行成功: 3秒 PHP版本555, 耗时: 166.268ms
+[2025-10-30 14:11:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:09] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8804ms
+[2025-10-30 14:11:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:10] 开始执行任务: test-task-1
+[2025-10-30 14:11:10] 任务执行成功: test-task-1, 耗时: 13.9362ms
+[2025-10-30 14:11:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:12] 任务执行成功: 3秒 PHP版本555, 耗时: 89.8608ms
+[2025-10-30 14:11:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:15] 开始执行任务: test-task-1
+[2025-10-30 14:11:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:15] 任务执行成功: test-task-1, 耗时: 16.0603ms
+[2025-10-30 14:11:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:15] 任务执行成功: 3秒 PHP版本555, 耗时: 91.3698ms
+[2025-10-30 14:11:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:18] 任务执行成功: 3秒 PHP版本555, 耗时: 89.3401ms
+[2025-10-30 14:11:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:20] 开始执行任务: test-task-1
+[2025-10-30 14:11:20] 任务执行成功: test-task-1, 耗时: 13.9912ms
+[2025-10-30 14:11:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:21] 任务执行成功: 3秒 PHP版本555, 耗时: 90.5461ms
+[2025-10-30 14:11:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6086ms
+[2025-10-30 14:11:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:25] 开始执行任务: test-task-1
+[2025-10-30 14:11:25] 任务执行成功: test-task-1, 耗时: 13.9676ms
+[2025-10-30 14:11:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:27] 任务执行成功: 3秒 PHP版本555, 耗时: 86.3546ms
+[2025-10-30 14:11:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:30] 开始执行任务: test-task-1
+[2025-10-30 14:11:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:30] 任务执行成功: test-task-1, 耗时: 16.6157ms
+[2025-10-30 14:11:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:30] 任务执行成功: 3秒 PHP版本555, 耗时: 88.4198ms
+[2025-10-30 14:11:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:33] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8302ms
+[2025-10-30 14:11:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:35] 开始执行任务: test-task-1
+[2025-10-30 14:11:35] 任务执行成功: test-task-1, 耗时: 14.0054ms
+[2025-10-30 14:11:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:36] 任务执行成功: 3秒 PHP版本555, 耗时: 87.346ms
+[2025-10-30 14:11:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.7849ms
+[2025-10-30 14:11:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:40] 开始执行任务: test-task-1
+[2025-10-30 14:11:40] 任务执行成功: test-task-1, 耗时: 14.4811ms
+[2025-10-30 14:11:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:42] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1318ms
+[2025-10-30 14:11:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:45] 开始执行任务: test-task-1
+[2025-10-30 14:11:45] 任务执行成功: test-task-1, 耗时: 16.0107ms
+[2025-10-30 14:11:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:45] 任务执行成功: 3秒 PHP版本555, 耗时: 87.8774ms
+[2025-10-30 14:11:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:48] 任务执行成功: 3秒 PHP版本555, 耗时: 84.8196ms
+[2025-10-30 14:11:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:50] 开始执行任务: test-task-1
+[2025-10-30 14:11:50] 任务执行成功: test-task-1, 耗时: 13.9675ms
+[2025-10-30 14:11:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:51] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6959ms
+[2025-10-30 14:11:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:54] 任务执行成功: 3秒 PHP版本555, 耗时: 86.0733ms
+[2025-10-30 14:11:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:11:55] 开始执行任务: test-task-1
+[2025-10-30 14:11:55] 任务执行成功: test-task-1, 耗时: 13.9358ms
+[2025-10-30 14:11:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:11:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:11:57] 任务执行成功: 3秒 PHP版本555, 耗时: 86.711ms
+[2025-10-30 14:11:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:00] 开始执行任务: test-task-1
+[2025-10-30 14:12:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:00] 任务执行成功: test-task-1, 耗时: 17.5135ms
+[2025-10-30 14:12:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:00] 任务执行成功: 3秒 PHP版本555, 耗时: 90.0394ms
+[2025-10-30 14:12:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:03] 任务执行成功: 3秒 PHP版本555, 耗时: 85.76ms
+[2025-10-30 14:12:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:05] 开始执行任务: test-task-1
+[2025-10-30 14:12:05] 任务执行成功: test-task-1, 耗时: 13.8232ms
+[2025-10-30 14:12:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:06] 任务执行成功: 3秒 PHP版本555, 耗时: 84.8193ms
+[2025-10-30 14:12:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:09] 任务执行成功: 3秒 PHP版本555, 耗时: 170.3033ms
+[2025-10-30 14:12:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:10] 开始执行任务: test-task-1
+[2025-10-30 14:12:10] 任务执行成功: test-task-1, 耗时: 16.5443ms
+[2025-10-30 14:12:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:12] 任务执行成功: 3秒 PHP版本555, 耗时: 89.3065ms
+[2025-10-30 14:12:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:15] 开始执行任务: test-task-1
+[2025-10-30 14:12:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:15] 任务执行成功: test-task-1, 耗时: 19.5779ms
+[2025-10-30 14:12:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:15] 任务执行成功: 3秒 PHP版本555, 耗时: 91.6389ms
+[2025-10-30 14:12:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:18] 任务执行成功: 3秒 PHP版本555, 耗时: 89.854ms
+[2025-10-30 14:12:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:20] 开始执行任务: test-task-1
+[2025-10-30 14:12:20] 任务执行成功: test-task-1, 耗时: 13.4609ms
+[2025-10-30 14:12:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1809ms
+[2025-10-30 14:12:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.9861ms
+[2025-10-30 14:12:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:25] 开始执行任务: test-task-1
+[2025-10-30 14:12:25] 任务执行成功: test-task-1, 耗时: 13.8815ms
+[2025-10-30 14:12:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:27] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8434ms
+[2025-10-30 14:12:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:30] 开始执行任务: test-task-1
+[2025-10-30 14:12:30] 任务执行成功: test-task-1, 耗时: 15.4663ms
+[2025-10-30 14:12:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:30] 任务执行成功: 3秒 PHP版本555, 耗时: 88.6813ms
+[2025-10-30 14:12:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:33] 任务执行成功: 3秒 PHP版本555, 耗时: 85.2242ms
+[2025-10-30 14:12:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:35] 开始执行任务: test-task-1
+[2025-10-30 14:12:35] 任务执行成功: test-task-1, 耗时: 13.4371ms
+[2025-10-30 14:12:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:36] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0899ms
+[2025-10-30 14:12:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6413ms
+[2025-10-30 14:12:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:40] 开始执行任务: test-task-1
+[2025-10-30 14:12:40] 任务执行成功: test-task-1, 耗时: 13.951ms
+[2025-10-30 14:12:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:42] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6639ms
+[2025-10-30 14:12:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:45] 开始执行任务: test-task-1
+[2025-10-30 14:12:45] 任务执行成功: test-task-1, 耗时: 16.0148ms
+[2025-10-30 14:12:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:45] 任务执行成功: 3秒 PHP版本555, 耗时: 89.561ms
+[2025-10-30 14:12:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:48] 任务执行成功: 3秒 PHP版本555, 耗时: 90.9375ms
+[2025-10-30 14:12:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:50] 开始执行任务: test-task-1
+[2025-10-30 14:12:50] 任务执行成功: test-task-1, 耗时: 13.9021ms
+[2025-10-30 14:12:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:51] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8239ms
+[2025-10-30 14:12:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:54] 任务执行成功: 3秒 PHP版本555, 耗时: 87.5138ms
+[2025-10-30 14:12:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:12:55] 开始执行任务: test-task-1
+[2025-10-30 14:12:55] 任务执行成功: test-task-1, 耗时: 13.9417ms
+[2025-10-30 14:12:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:12:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:12:57] 任务执行成功: 3秒 PHP版本555, 耗时: 86.1433ms
+[2025-10-30 14:12:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:00] 开始执行任务: test-task-1
+[2025-10-30 14:13:00] 任务执行成功: test-task-1, 耗时: 17.9649ms
+[2025-10-30 14:13:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:00] 任务执行成功: 3秒 PHP版本555, 耗时: 90.8072ms
+[2025-10-30 14:13:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:03] 任务执行成功: 3秒 PHP版本555, 耗时: 86.2763ms
+[2025-10-30 14:13:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:05] 开始执行任务: test-task-1
+[2025-10-30 14:13:05] 任务执行成功: test-task-1, 耗时: 13.89ms
+[2025-10-30 14:13:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:06] 任务执行成功: 3秒 PHP版本555, 耗时: 88.8943ms
+[2025-10-30 14:13:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:09] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7436ms
+[2025-10-30 14:13:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:10] 开始执行任务: test-task-1
+[2025-10-30 14:13:10] 任务执行成功: test-task-1, 耗时: 13.4192ms
+[2025-10-30 14:13:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:12] 任务执行成功: 3秒 PHP版本555, 耗时: 84.885ms
+[2025-10-30 14:13:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:15] 开始执行任务: test-task-1
+[2025-10-30 14:13:15] 任务执行成功: test-task-1, 耗时: 15.93ms
+[2025-10-30 14:13:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:15] 任务执行成功: 3秒 PHP版本555, 耗时: 87.4254ms
+[2025-10-30 14:13:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:18] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1479ms
+[2025-10-30 14:13:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:20] 开始执行任务: test-task-1
+[2025-10-30 14:13:20] 任务执行成功: test-task-1, 耗时: 13.8771ms
+[2025-10-30 14:13:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.5134ms
+[2025-10-30 14:13:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0887ms
+[2025-10-30 14:13:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:25] 开始执行任务: test-task-1
+[2025-10-30 14:13:25] 任务执行成功: test-task-1, 耗时: 13.8952ms
+[2025-10-30 14:13:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:27] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1952ms
+[2025-10-30 14:13:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:30] 开始执行任务: test-task-1
+[2025-10-30 14:13:30] 任务执行成功: test-task-1, 耗时: 15.4433ms
+[2025-10-30 14:13:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:30] 任务执行成功: 3秒 PHP版本555, 耗时: 86.6421ms
+[2025-10-30 14:13:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:33] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9602ms
+[2025-10-30 14:13:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:35] 开始执行任务: test-task-1
+[2025-10-30 14:13:35] 任务执行成功: test-task-1, 耗时: 13.9227ms
+[2025-10-30 14:13:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:36] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7274ms
+[2025-10-30 14:13:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.829ms
+[2025-10-30 14:13:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:40] 开始执行任务: test-task-1
+[2025-10-30 14:13:40] 任务执行成功: test-task-1, 耗时: 13.955ms
+[2025-10-30 14:13:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:42] 任务执行成功: 3秒 PHP版本555, 耗时: 84.757ms
+[2025-10-30 14:13:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:45] 开始执行任务: test-task-1
+[2025-10-30 14:13:45] 任务执行成功: test-task-1, 耗时: 15.5209ms
+[2025-10-30 14:13:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:45] 任务执行成功: 3秒 PHP版本555, 耗时: 87.0367ms
+[2025-10-30 14:13:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:48] 任务执行成功: 3秒 PHP版本555, 耗时: 84.8892ms
+[2025-10-30 14:13:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:50] 开始执行任务: test-task-1
+[2025-10-30 14:13:50] 任务执行成功: test-task-1, 耗时: 13.3593ms
+[2025-10-30 14:13:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:51] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9961ms
+[2025-10-30 14:13:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:54] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9097ms
+[2025-10-30 14:13:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:13:55] 开始执行任务: test-task-1
+[2025-10-30 14:13:55] 任务执行成功: test-task-1, 耗时: 13.8815ms
+[2025-10-30 14:13:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:13:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:13:57] 任务执行成功: 3秒 PHP版本555, 耗时: 85.0266ms
+[2025-10-30 14:13:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:00] 开始执行任务: test-task-1
+[2025-10-30 14:14:00] 任务执行成功: test-task-1, 耗时: 16.602ms
+[2025-10-30 14:14:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:00] 任务执行成功: 3秒 PHP版本555, 耗时: 105.7021ms
+[2025-10-30 14:14:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:03] 任务执行成功: 3秒 PHP版本555, 耗时: 85.309ms
+[2025-10-30 14:14:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:05] 开始执行任务: test-task-1
+[2025-10-30 14:14:05] 任务执行成功: test-task-1, 耗时: 13.2778ms
+[2025-10-30 14:14:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:06] 任务执行成功: 3秒 PHP版本555, 耗时: 85.221ms
+[2025-10-30 14:14:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:09] 任务执行成功: 3秒 PHP版本555, 耗时: 84.2651ms
+[2025-10-30 14:14:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:10] 开始执行任务: test-task-1
+[2025-10-30 14:14:10] 任务执行成功: test-task-1, 耗时: 13.4387ms
+[2025-10-30 14:14:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:12] 任务执行成功: 3秒 PHP版本555, 耗时: 84.921ms
+[2025-10-30 14:14:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:15] 开始执行任务: test-task-1
+[2025-10-30 14:14:15] 任务执行成功: test-task-1, 耗时: 15.477ms
+[2025-10-30 14:14:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:15] 任务执行成功: 3秒 PHP版本555, 耗时: 86.3715ms
+[2025-10-30 14:14:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:18] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7877ms
+[2025-10-30 14:14:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:20] 开始执行任务: test-task-1
+[2025-10-30 14:14:20] 任务执行成功: test-task-1, 耗时: 13.9711ms
+[2025-10-30 14:14:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:21] 任务执行成功: 3秒 PHP版本555, 耗时: 85.2338ms
+[2025-10-30 14:14:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.4558ms
+[2025-10-30 14:14:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:25] 开始执行任务: test-task-1
+[2025-10-30 14:14:25] 任务执行成功: test-task-1, 耗时: 13.8854ms
+[2025-10-30 14:14:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:27] 任务执行成功: 3秒 PHP版本555, 耗时: 84.5853ms
+[2025-10-30 14:14:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:30] 开始执行任务: test-task-1
+[2025-10-30 14:14:30] 任务执行成功: test-task-1, 耗时: 16.0161ms
+[2025-10-30 14:14:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:30] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8923ms
+[2025-10-30 14:14:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:33] 任务执行成功: 3秒 PHP版本555, 耗时: 84.6899ms
+[2025-10-30 14:14:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:35] 开始执行任务: test-task-1
+[2025-10-30 14:14:35] 任务执行成功: test-task-1, 耗时: 13.4709ms
+[2025-10-30 14:14:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:36] 任务执行成功: 3秒 PHP版本555, 耗时: 106.3712ms
+[2025-10-30 14:14:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:39] 任务执行成功: 3秒 PHP版本555, 耗时: 86.3307ms
+[2025-10-30 14:14:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:40] 开始执行任务: test-task-1
+[2025-10-30 14:14:40] 任务执行成功: test-task-1, 耗时: 14.0297ms
+[2025-10-30 14:14:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:42] 任务执行成功: 3秒 PHP版本555, 耗时: 85.2122ms
+[2025-10-30 14:14:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:45] 开始执行任务: test-task-1
+[2025-10-30 14:14:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:45] 任务执行成功: test-task-1, 耗时: 16.0639ms
+[2025-10-30 14:14:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:45] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8295ms
+[2025-10-30 14:14:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:48] 任务执行成功: 3秒 PHP版本555, 耗时: 85.1628ms
+[2025-10-30 14:14:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:50] 开始执行任务: test-task-1
+[2025-10-30 14:14:50] 任务执行成功: test-task-1, 耗时: 13.9861ms
+[2025-10-30 14:14:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:51] 任务执行成功: 3秒 PHP版本555, 耗时: 85.4763ms
+[2025-10-30 14:14:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:54] 任务执行成功: 3秒 PHP版本555, 耗时: 87.1238ms
+[2025-10-30 14:14:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:14:55] 开始执行任务: test-task-1
+[2025-10-30 14:14:55] 任务执行成功: test-task-1, 耗时: 13.9516ms
+[2025-10-30 14:14:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:14:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:14:57] 任务执行成功: 3秒 PHP版本555, 耗时: 105.4588ms
+[2025-10-30 14:14:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:00] 开始执行任务: test-task-1
+[2025-10-30 14:15:00] 任务执行成功: test-task-1, 耗时: 17.7435ms
+[2025-10-30 14:15:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:00] 任务执行成功: 3秒 PHP版本555, 耗时: 89.9336ms
+[2025-10-30 14:15:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:03] 任务执行成功: 3秒 PHP版本555, 耗时: 86.6084ms
+[2025-10-30 14:15:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:05] 开始执行任务: test-task-1
+[2025-10-30 14:15:05] 任务执行成功: test-task-1, 耗时: 13.8842ms
+[2025-10-30 14:15:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:06] 任务执行成功: 3秒 PHP版本555, 耗时: 87.0421ms
+[2025-10-30 14:15:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:09] 任务执行成功: 3秒 PHP版本555, 耗时: 93.66ms
+[2025-10-30 14:15:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:10] 开始执行任务: test-task-1
+[2025-10-30 14:15:10] 任务执行成功: test-task-1, 耗时: 14.4934ms
+[2025-10-30 14:15:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:12] 任务执行成功: 3秒 PHP版本555, 耗时: 85.3223ms
+[2025-10-30 14:15:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:15] 开始执行任务: test-task-1
+[2025-10-30 14:15:15] 任务执行成功: test-task-1, 耗时: 16.4281ms
+[2025-10-30 14:15:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:15] 任务执行成功: 3秒 PHP版本555, 耗时: 88.4293ms
+[2025-10-30 14:15:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:18] 任务执行成功: 3秒 PHP版本555, 耗时: 95.9186ms
+[2025-10-30 14:15:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:20] 开始执行任务: test-task-1
+[2025-10-30 14:15:20] 任务执行成功: test-task-1, 耗时: 13.4161ms
+[2025-10-30 14:15:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:21] 任务执行成功: 3秒 PHP版本555, 耗时: 88.8563ms
+[2025-10-30 14:15:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:24] 任务执行成功: 3秒 PHP版本555, 耗时: 85.604ms
+[2025-10-30 14:15:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:25] 开始执行任务: test-task-1
+[2025-10-30 14:15:25] 任务执行成功: test-task-1, 耗时: 13.9761ms
+[2025-10-30 14:15:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:27] 任务执行成功: 3秒 PHP版本555, 耗时: 86.4856ms
+[2025-10-30 14:15:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:30] 开始执行任务: test-task-1
+[2025-10-30 14:15:30] 任务执行成功: test-task-1, 耗时: 16.581ms
+[2025-10-30 14:15:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:30] 任务执行成功: 3秒 PHP版本555, 耗时: 92.0554ms
+[2025-10-30 14:15:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:33] 任务执行成功: 3秒 PHP版本555, 耗时: 86.9064ms
+[2025-10-30 14:15:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:35] 开始执行任务: test-task-1
+[2025-10-30 14:15:35] 任务执行成功: test-task-1, 耗时: 14.4837ms
+[2025-10-30 14:15:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:36] 任务执行成功: 3秒 PHP版本555, 耗时: 85.8222ms
+[2025-10-30 14:15:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:39] 任务执行成功: 3秒 PHP版本555, 耗时: 97.6713ms
+[2025-10-30 14:15:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:40] 开始执行任务: test-task-1
+[2025-10-30 14:15:40] 任务执行成功: test-task-1, 耗时: 13.9342ms
+[2025-10-30 14:15:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:42] 任务执行成功: 3秒 PHP版本555, 耗时: 84.8507ms
+[2025-10-30 14:15:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:45] 开始执行任务: test-task-1
+[2025-10-30 14:15:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:45] 任务执行成功: test-task-1, 耗时: 16.0484ms
+[2025-10-30 14:15:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:45] 任务执行成功: 3秒 PHP版本555, 耗时: 88.0321ms
+[2025-10-30 14:15:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:48] 任务执行成功: 3秒 PHP版本555, 耗时: 84.4129ms
+[2025-10-30 14:15:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:50] 开始执行任务: test-task-1
+[2025-10-30 14:15:50] 任务执行成功: test-task-1, 耗时: 13.9697ms
+[2025-10-30 14:15:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:51] 任务执行成功: 3秒 PHP版本555, 耗时: 84.9241ms
+[2025-10-30 14:15:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:54] 任务执行成功: 3秒 PHP版本555, 耗时: 84.5229ms
+[2025-10-30 14:15:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:15:55] 开始执行任务: test-task-1
+[2025-10-30 14:15:55] 任务执行成功: test-task-1, 耗时: 13.9574ms
+[2025-10-30 14:15:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:15:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:15:57] 任务执行成功: 3秒 PHP版本555, 耗时: 84.6897ms
+[2025-10-30 14:15:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:00] 开始执行任务: test-task-1
+[2025-10-30 14:16:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:00] 任务执行成功: test-task-1, 耗时: 16.0728ms
+[2025-10-30 14:16:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:00] 任务执行成功: 3秒 PHP版本555, 耗时: 88.4885ms
+[2025-10-30 14:16:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:03] 任务执行成功: 3秒 PHP版本555, 耗时: 104.7615ms
+[2025-10-30 14:16:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:05] 开始执行任务: test-task-1
+[2025-10-30 14:16:05] 任务执行成功: test-task-1, 耗时: 13.9324ms
+[2025-10-30 14:16:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:06] 任务执行成功: 3秒 PHP版本555, 耗时: 86.0238ms
+[2025-10-30 14:16:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:09] 任务执行成功: 3秒 PHP版本555, 耗时: 85.5251ms
+[2025-10-30 14:16:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:10] 开始执行任务: test-task-1
+[2025-10-30 14:16:10] 任务执行成功: test-task-1, 耗时: 13.9836ms
+[2025-10-30 14:16:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:12] 任务执行成功: 3秒 PHP版本555, 耗时: 85.542ms
+[2025-10-30 14:16:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:15] 开始执行任务: test-task-1
+[2025-10-30 14:16:15] 任务执行成功: test-task-1, 耗时: 16.0741ms
+[2025-10-30 14:16:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:15] 任务执行成功: 3秒 PHP版本555, 耗时: 86.8523ms
+[2025-10-30 14:16:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:18] 任务执行成功: 3秒 PHP版本555, 耗时: 84.7349ms
+[2025-10-30 14:16:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:20] 开始执行任务: test-task-1
+[2025-10-30 14:16:20] 任务执行成功: test-task-1, 耗时: 13.4498ms
+[2025-10-30 14:16:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:21] 任务执行成功: 3秒 PHP版本555, 耗时: 88.2757ms
+[2025-10-30 14:16:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:24] 任务执行成功: 3秒 PHP版本555, 耗时: 88.2406ms
+[2025-10-30 14:16:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:25] 开始执行任务: test-task-1
+[2025-10-30 14:16:25] 任务执行成功: test-task-1, 耗时: 13.8888ms
+[2025-10-30 14:16:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:27] 任务执行成功: 3秒 PHP版本555, 耗时: 88.2014ms
+[2025-10-30 14:16:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:30] 开始执行任务: test-task-1
+[2025-10-30 14:16:30] 任务执行成功: test-task-1, 耗时: 16.0204ms
+[2025-10-30 14:16:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:30] 任务执行成功: 3秒 PHP版本555, 耗时: 90.0916ms
+[2025-10-30 14:16:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:33] 任务执行成功: 3秒 PHP版本555, 耗时: 87.6287ms
+[2025-10-30 14:16:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:35] 开始执行任务: test-task-1
+[2025-10-30 14:16:35] 任务执行成功: test-task-1, 耗时: 14.3524ms
+[2025-10-30 14:16:35] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:36] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:36] 任务执行成功: 3秒 PHP版本555, 耗时: 95.5425ms
+[2025-10-30 14:16:36] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:39] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:39] 任务执行成功: 3秒 PHP版本555, 耗时: 85.7448ms
+[2025-10-30 14:16:39] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:40] 开始执行任务: test-task-1
+[2025-10-30 14:16:40] 任务执行成功: test-task-1, 耗时: 13.9432ms
+[2025-10-30 14:16:40] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:42] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:42] 任务执行成功: 3秒 PHP版本555, 耗时: 84.472ms
+[2025-10-30 14:16:42] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:45] 开始执行任务: test-task-1
+[2025-10-30 14:16:45] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:45] 任务执行成功: test-task-1, 耗时: 15.4945ms
+[2025-10-30 14:16:45] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:45] 任务执行成功: 3秒 PHP版本555, 耗时: 86.5986ms
+[2025-10-30 14:16:45] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:48] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:48] 任务执行成功: 3秒 PHP版本555, 耗时: 85.6487ms
+[2025-10-30 14:16:48] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:50] 开始执行任务: test-task-1
+[2025-10-30 14:16:50] 任务执行成功: test-task-1, 耗时: 13.8342ms
+[2025-10-30 14:16:50] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:51] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:51] 任务执行成功: 3秒 PHP版本555, 耗时: 101.4785ms
+[2025-10-30 14:16:51] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:54] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:54] 任务执行成功: 3秒 PHP版本555, 耗时: 85.88ms
+[2025-10-30 14:16:54] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:16:55] 开始执行任务: test-task-1
+[2025-10-30 14:16:55] 任务执行成功: test-task-1, 耗时: 14.8907ms
+[2025-10-30 14:16:55] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:16:57] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:16:57] 任务执行成功: 3秒 PHP版本555, 耗时: 84.1702ms
+[2025-10-30 14:16:57] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:00] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:00] 开始执行任务: test-task-1
+[2025-10-30 14:17:00] 任务执行成功: test-task-1, 耗时: 17.7717ms
+[2025-10-30 14:17:00] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:00] 任务执行成功: 3秒 PHP版本555, 耗时: 91.5324ms
+[2025-10-30 14:17:00] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:03] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:03] 任务执行成功: 3秒 PHP版本555, 耗时: 87.2208ms
+[2025-10-30 14:17:03] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:05] 开始执行任务: test-task-1
+[2025-10-30 14:17:05] 任务执行成功: test-task-1, 耗时: 14.0247ms
+[2025-10-30 14:17:05] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:06] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:06] 任务执行成功: 3秒 PHP版本555, 耗时: 86.6076ms
+[2025-10-30 14:17:06] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:09] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:09] 任务执行成功: 3秒 PHP版本555, 耗时: 84.85ms
+[2025-10-30 14:17:09] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:10] 开始执行任务: test-task-1
+[2025-10-30 14:17:10] 任务执行成功: test-task-1, 耗时: 13.9224ms
+[2025-10-30 14:17:10] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:12] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:12] 任务执行成功: 3秒 PHP版本555, 耗时: 85.4077ms
+[2025-10-30 14:17:12] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:15] 开始执行任务: test-task-1
+[2025-10-30 14:17:15] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:15] 任务执行成功: test-task-1, 耗时: 15.8016ms
+[2025-10-30 14:17:15] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:15] 任务执行成功: 3秒 PHP版本555, 耗时: 88.8915ms
+[2025-10-30 14:17:15] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:18] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:18] 任务执行成功: 3秒 PHP版本555, 耗时: 88.5009ms
+[2025-10-30 14:17:18] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:20] 开始执行任务: test-task-1
+[2025-10-30 14:17:20] 任务执行成功: test-task-1, 耗时: 16.9949ms
+[2025-10-30 14:17:20] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:21] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:21] 任务执行成功: 3秒 PHP版本555, 耗时: 88.6818ms
+[2025-10-30 14:17:21] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:24] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:24] 任务执行成功: 3秒 PHP版本555, 耗时: 89.1242ms
+[2025-10-30 14:17:24] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:25] 开始执行任务: test-task-1
+[2025-10-30 14:17:25] 任务执行成功: test-task-1, 耗时: 16.5001ms
+[2025-10-30 14:17:25] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:27] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:27] 任务执行成功: 3秒 PHP版本555, 耗时: 89.5225ms
+[2025-10-30 14:17:27] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:30] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:30] 开始执行任务: test-task-1
+[2025-10-30 14:17:30] 任务执行成功: test-task-1, 耗时: 15.6203ms
+[2025-10-30 14:17:30] 任务 【test-task-1】 输出: 
+Hello World
+
+[2025-10-30 14:17:30] 任务执行成功: 3秒 PHP版本555, 耗时: 88.2586ms
+[2025-10-30 14:17:30] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:33] 开始执行任务: 3秒 PHP版本555
+[2025-10-30 14:17:33] 任务执行成功: 3秒 PHP版本555, 耗时: 85.2394ms
+[2025-10-30 14:17:33] 任务 【3秒 PHP版本555】 输出: 
+PHP 8.3.25 (cli) (built: Aug 26 2025 21:19:48) (NTS Visual C++ 2019 x64)
+Copyright (c) The PHP Group
+Zend Engine v4.3.25, Copyright (c) Zend Technologies
+
+[2025-10-30 14:17:35] 开始执行任务: test-task-1
+[2025-10-30 14:17:35] 任务执行成功: test-task-1, 耗时: 14.3817ms
+[2025-10-30 14:17:35] 任务 【test-task-1】 输出: 
+Hello World
+

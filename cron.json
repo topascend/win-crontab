@@ -1,0 +1,27 @@
+[
+  {
+    "cron": "*/5 * * * * *",
+    "cmd": "echo Hello World",
+    "mark": "test-task-1"
+  },
+  {
+    "cron": "0 0 3 * * *",
+    "cmd": "C:\\backup\\daily_backup.bat",
+    "mark": "daily-backup"
+  },
+  {
+    "cron": "0 0 0 * * 0",
+    "cmd": "C:\\scripts\\weekly_report.bat",
+    "mark": "weekly-report"
+  },
+   {
+    "cron": "*/3 * * * * *",
+    "cmd": "php -v",
+    "mark": "3秒 PHP版本555"
+  },
+  {
+    "cron": "0 0 12 * * *",
+    "cmd": "echo 新添加的任务",
+    "mark": "new-task"
+  }
+]
